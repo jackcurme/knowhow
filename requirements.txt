@@ -1,0 +1,12 @@
+streamlit
+openai
+PyPDF2
+python-docx
+pandas
+openpyxl
+python-pptx
+Pillow
+boto3
+botocore
+oss2
+requests
